@@ -64,14 +64,14 @@ SELECT item_rank, item_purchased, category, total_orders
 FROM item_counts
 WHERE item_rank <=3;
 
---Q9. Are customers who are repeat buyers (more than 5 previous purchases) also likely to subscribe?
+--Q9. Clients habitués
 SELECT subscription_status,
        COUNT(customer_id) AS repeat_buyers
 FROM customer
 WHERE previous_purchases > 5
 GROUP BY subscription_status;
 
---Q10. What is the revenue contribution of each age group? 
+--Q10. Revenus par groupe d'age? 
 SELECT 
     age_group,
     SUM(purchase_amount) AS total_revenue
