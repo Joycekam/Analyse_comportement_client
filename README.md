@@ -41,8 +41,7 @@ Le projet se décompose en quatre grandes étapes :
 ### 1. Cloner le dépôt GitHub
 
 ```bash
-git clone [Lien du dépôt GitHub]
-cd customer-trends-data-analysis-SQL-Python-PowerBI
+git clone https://github.com/Joycekam/Analyse_comportement_client
 ```
 ### 2. Ouvrir le notebook Python
 
