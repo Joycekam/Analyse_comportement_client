@@ -6,7 +6,7 @@ Ce projet présente un processus complet d'analyse de données (End-to-End Data 
 
 L'objectif de ce projet est de reproduire un processus complet d'analyse de données en entreprise. Il s'agit de transformer des données brutes en informations exploitables pour faciliter la prise de décision.
 
-Le projet se décompose en quatre grandes étapes :
+Le projet se décompose en trois grandes étapes :
 
 ### 1. Préparation des données, modélisation et analyse exploratoire (Python)
 
@@ -29,12 +29,6 @@ Le projet se décompose en quatre grandes étapes :
 - Concevoir un tableau de bord interactif.
 - Mettre en évidence les principales tendances et les comportements des clients.
 - Présenter les indicateurs clés permettant d'accompagner la prise de décision.
-
-### 4. Rapport et présentation des résultats
-
-- Rédiger un rapport présentant les principales conclusions de l'analyse.
-- Formuler des recommandations métier à partir des résultats obtenus.
-- Préparer une présentation visuelle pour communiquer les résultats aux parties prenantes.
 
 ## Installation et utilisation du projet
 
